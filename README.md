@@ -23,4 +23,4 @@
 WordPress 5.8+ ، PHP 7.4+
 
 ## الترخيص
-GPL-2.0-or-later
+[GPL-2.0-or-later](LICENSE)
